@@ -19,8 +19,8 @@ def generate_launch_description():
         output='screen',
         parameters=[{
             'camera_resolution': Resolutions.RES_1920x1080_8FPS.value,
-            'roi_height': 50,       #  crop de los frames de cameras, debe ser mayor a correlation_window_size,  No enviar si no se utiliza,    
-            'downsample_factor': 5
+            'roi_height': 300,       #  crop de los frames de cameras, debe ser mayor a correlation_window_size,  No enviar si no se utiliza,    
+            'downsample_factor': 4
         }]
     )
 
